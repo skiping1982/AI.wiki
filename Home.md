@@ -24,7 +24,14 @@ Welcome to the AI wiki!
 
 先验知识 vs 预测
 
-
+[INFO]PEAS(Performance, Environment, Actuators, Sensor) 
+Environment
+* 可观察性
+* 确定性与随机性
+* 片段式与延续式
+* 静态与动态环境
+* 离散时间段和连续时间段换件
+* 单智能体和多智能体互动
 
 
 
