@@ -22,6 +22,9 @@ Welcome to the AI wiki!
 * 语言学
 
 
+先验知识 vs 预测
+
+
 
 
 
