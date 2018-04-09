@@ -36,6 +36,7 @@ Environment
 Agent：
 * 简单发射型智能体
 * 基于模型的反射型智能体
-* 基于目标的智能体
+* 基于目标的智能体(planning agent) 
 * 基于效用的智能体
+[INFO]NP 完全性
 
