@@ -62,7 +62,9 @@ Agent：
 > 深度受限搜索（超过深度为L的节点当做没有后继对待）
 ### 有信息搜索
 * 贪婪最佳搜索（greedy best-first search）
-* A* 搜索 f(n)=g(n)+h(n) where g(n) cost of being here, h(n) cost from here to target 
+* A* 搜索 
+> f(n)=g(n)+h(n) where g(n) cost of being here, h(n) cost from here to target 
+
 
 
 
