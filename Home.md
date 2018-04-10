@@ -66,5 +66,7 @@ Agent：
 > f(n)=g(n)+h(n) where g(n) cost of being here, h(n) cost from here to target 
 > 启发函数：评估行动结果与目标状态的距离
 ### 对抗搜索（博弈）
+### 约束条件搜索
+
 
 
