@@ -64,7 +64,7 @@ Agent：
 * 贪婪最佳搜索（greedy best-first search）
 * A* 搜索 
 > f(n)=g(n)+h(n) where g(n) cost of being here, h(n) cost from here to target 
-
+> 启发函数：评估行动结果与目标状态的距离
 
 
 
